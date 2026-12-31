@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heterarchy: three desert houses with nothing on top</title>
+<meta name="description" content="Three desert houses by Ben Micallef. Three beams, three power buses and three control loops each close into a circle, so no part is on top.">
+<meta property="og:title" content="Heterarchy">
+<meta property="og:description" content="Three desert houses with no main beam, no master battery and no controller on top.">
+<meta property="og:image" content="https://bamicallef35-netizen.github.io/heterarchy/renders/houses/circle-house-court-at-dusk.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 20 20'%3E%3Cg stroke='%236B1C2B' stroke-width='3.4' fill='none'%3E%3Cpath id='a' d='M-2 2V-9'/%3E%3Cpath d='M-2 2V-9' transform='rotate(120)'/%3E%3Cpath d='M-2 2V-9' transform='rotate(240)'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="web/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+
+<header class="stage" id="top">
+  <canvas id="view" aria-label="A 3D model of the chosen house. Drag to turn it."></canvas>
+  <div class="title">
+    <h1>Heterarchy</h1>
+    <p>Three houses for the desert, with nothing on top. Each part rests on the next, and the last rests on the first.</p>
+    <div class="pick" role="group" aria-label="House">
+      <button data-house="circle" aria-pressed="true">Circle house</button>
+      <button data-house="rectangle-triangle" aria-pressed="false">Rectangle-triangle house</button>
+      <button data-house="tent" aria-pressed="false">Tent house</button>
+    </div>
+  </div>
+  <p class="loading" id="loading" role="status">Loading the model</p>
+
+  <section class="board" aria-labelledby="board-h">
+    <h2 id="board-h">Pull a lever, then pull all three</h2>
+    <div class="net" id="net">
+      <svg viewBox="-200 -178 400 340" aria-hidden="true" id="wires"></svg>
+      <button class="lever" data-loop="ground" aria-pressed="false"><b>Ground</b><span>wind, cold nights</span></button>
+      <button class="lever" data-loop="people" aria-pressed="false"><b>People</b><span>the levers</span></button>
+      <button class="lever" data-loop="climate" aria-pressed="false"><b>Climate</b><span>room thermostats</span></button>
+    </div>
+    <p class="says" id="says" role="status"></p>
+    <fieldset class="wiring">
+      <legend>Each loop is stopped by its neighbour’s</legend>
+      <label><input type="radio" name="wiring" value="output" checked> output</label>
+      <label><input type="radio" name="wiring" value="request"> request</label>
+    </fieldset>
+  </section>
+</header>
+
+<main>
+<section class="idea">
+  <h2>The idea</h2>
+  <div class="cols">
+    <p>In 1945 Warren McCulloch drew a nervous net that chose A over B, B over C, and C over A. Every choice was definite. Put together, they had no highest value. He named the arrangement a heterarchy.</p>
+    <p>I use his circle as a building rule. Where three parts of these buildings meet, each one rests on the next. Preference in his net becomes bearing in mine, so one part carries, feeds or overrides another, and the order closes on itself.</p>
+  </div>
+  <figure class="ranks">
+    <div id="ranks"></div>
+    <figcaption>The six ways to rank the three loops, and how many of their three overrides each ranking gets right. None gets all three. This list is worked out by the page.</figcaption>
+  </figure>
+</section>
+
+<section class="joint">
+  <h2>In the steel</h2>
+  <div class="pair">
+    <figure><img loading="lazy" src="renders/joint/three-beam-joint.jpg" alt="Three steel beams in a pinwheel, each ending on the side of the next"></figure>
+    <figure><img loading="lazy" src="renders/joint/three-beam-joint-one-beam-out.jpg" alt="The same joint with one beam unbolted and lifted out"></figure>
+  </div>
+  <div class="cols">
+    <p>Three identical beams, three plates, twelve bolts. Each beam ends on the side of the next, and there is no main beam. Any one can be unbolted and lifted out while props hold the other two.</p>
+    <p>The circle has a price. The force that leaves one beam lands on the next, goes round, and comes back, so every joint passes on <strong id="passed">2.01</strong> times the load that sits on its beam. Put a load on one beam alone and all three joints feel it.</p>
+  </div>
+</section>
+
+<section class="power">
+  <h2>In the power</h2>
+  <div class="cols">
+    <p>Each wing has its own battery and its own 48-volt bus. A bus reads 48 V when its battery is empty and 54 V when it is full. Between neighbours, current runs from the higher voltage to the lower, 10 amps a volt, 30 at most. Voltage is the only message.</p>
+    <p>No board in the middle shares the power out. Drain one battery and its two neighbours answer by themselves. Cut a tie and the ring is a line, which still joins all three.</p>
+  </div>
+  <div class="buses" id="buses"></div>
+  <p class="note">One second here is half an hour. The converters are treated as instant. Whether three real converters and three real ties stay steady together is a test I have not run.</p>
+</section>
+
+<section class="control">
+  <h2>In the control</h2>
+  <div class="cols">
+    <p>Three loops of relays and thermostats run each house, with no computer. Ground asks for the closed state when the wind or the cold comes. Climate asks for the breeze. People ask for supper in the open. Ground overrides People, People overrides Climate, Climate overrides Ground.</p>
+    <p>Wire each override from the neighbour’s output, and three requests at once make a ring of three inverters. It has no state it can stay in. The relays chase each other round the circle and the house hunts. Wire the override from the neighbour’s request and nothing feeds back. When all three ask, no request gets out, and the house holds where it stands until a person decides.</p>
+  </div>
+  <div class="tablewrap"><table id="truth"><thead><tr><th scope="col">Who asks</th><th scope="col">Stopped by output</th><th scope="col">Stopped by request</th></tr></thead><tbody></tbody></table></div>
+  <p class="note">The page checks all eight cases, every starting position, and every order in which the relays can move. This settles the relays alone. A room warms slowly and a thermostat answers late, so the houses could still hunt through their own air, and that proof is still missing. In the design a loop only asks and a person makes the move. Here the house moves by itself so you can see it.</p>
+</section>
+
+<section class="houses">
+  <h2>The three houses</h2>
+  <article>
+    <img class="wide" loading="lazy" src="renders/houses/circle-house-court-at-dusk.jpg" alt="The court of the circle house at dusk, with a round concrete bench under three overlapping roofs">
+    <div class="cols"><h3>Circle house</h3><p>Three round rooms on one court, 120 m² inside. Each roof ring rests on an arm held out from the next drum. The outer walls turn. One weighs 14.8 tonnes and takes 22 newtons on the crank with the power off.</p></div>
+    <div class="states" data-names="closed,breeze,supper"><img loading="lazy" src="renders/houses/circle-house-state-A-closed.jpg" alt="State A, closed"><img loading="lazy" src="renders/houses/circle-house-state-B-breeze.jpg" alt="State B, breeze"><img loading="lazy" src="renders/houses/circle-house-state-C-supper.jpg" alt="State C, supper"></div>
+  </article>
+  <article>
+    <img class="wide" loading="lazy" src="renders/houses/rectangle-triangle-house-court-at-dusk.jpg" alt="The court of the rectangle-triangle house at dusk, with three people at the shared kitchen">
+    <div class="cols"><h3>Rectangle-triangle house</h3><p>Twelve rooms in three wings, 138 m² inside. Nine of them roll on rails. A room of 16 tonnes moves one bay in ten and a half minutes. Each wing’s roof trough lies on the trough of the next.</p></div>
+    <div class="states" data-names="closed,breeze,supper"><img loading="lazy" src="renders/houses/rectangle-triangle-house-state-A-closed.jpg" alt="State A, closed"><img loading="lazy" src="renders/houses/rectangle-triangle-house-state-B-breeze.jpg" alt="State B, breeze"><img loading="lazy" src="renders/houses/rectangle-triangle-house-state-C-supper.jpg" alt="State C, supper"></div>
+  </article>
+  <article>
+    <img class="wide" loading="lazy" src="renders/houses/tent-house-at-dusk-C-supper.jpg" alt="The tent house at dusk, one canvas lifted and lit from inside">
+    <div class="cols"><h3>Tent house</h3><p>Three wings under canvas, 179 m² inside. Three leaning masts and nine ties hold the cloth up. The frame is stiff only as a whole. Each canvas lifts in turn.</p></div>
+    <div class="states" data-names="closed,breeze,supper"><img loading="lazy" src="renders/houses/tent-house-from-above-A-closed.jpg" alt="State A, closed"><img loading="lazy" src="renders/houses/tent-house-from-above-B-breeze.jpg" alt="State B, breeze"><img loading="lazy" src="renders/houses/tent-house-from-above-C-supper.jpg" alt="State C, supper"></div>
+  </article>
+</section>
+
+<section class="furniture">
+  <h2>The furniture</h2>
+  <p class="lead">Five pieces, each with three uses and no first one.</p>
+  <div class="states" data-piece="Chair" data-names="eating,working,resting"><img loading="lazy" src="renders/furniture/chair-A-eating.jpg" alt="Chair, eating"><img loading="lazy" src="renders/furniture/chair-B-working.jpg" alt="Chair, working"><img loading="lazy" src="renders/furniture/chair-C-resting.jpg" alt="Chair, resting"></div>
+  <div class="states" data-piece="Table" data-names="eating,drawing,showing"><img loading="lazy" src="renders/furniture/table-A-eating.jpg" alt="Table, eating"><img loading="lazy" src="renders/furniture/table-B-drawing.jpg" alt="Table, drawing"><img loading="lazy" src="renders/furniture/table-C-showing.jpg" alt="Table, showing"></div>
+  <div class="states" data-piece="Cabinet" data-names="storing,showing,serving"><img loading="lazy" src="renders/furniture/cabinet-A-storing.jpg" alt="Cabinet, storing"><img loading="lazy" src="renders/furniture/cabinet-B-showing.jpg" alt="Cabinet, showing"><img loading="lazy" src="renders/furniture/cabinet-C-serving.jpg" alt="Cabinet, serving"></div>
+  <div class="states" data-piece="Bed" data-names="sleeping,sitting,storing"><img loading="lazy" src="renders/furniture/bed-A-sleeping.jpg" alt="Bed, sleeping"><img loading="lazy" src="renders/furniture/bed-B-sitting.jpg" alt="Bed, sitting"><img loading="lazy" src="renders/furniture/bed-C-storing.jpg" alt="Bed, storing"></div>
+  <div class="states" data-piece="Workshop bench" data-names="designing,making,testing"><img loading="lazy" src="renders/furniture/workshop-A-designing.jpg" alt="Workshop bench, designing"><img loading="lazy" src="renders/furniture/workshop-B-making.jpg" alt="Workshop bench, making"><img loading="lazy" src="renders/furniture/workshop-C-testing.jpg" alt="Workshop bench, testing"></div>
+</section>
+
+<section class="site">
+  <h2>Round the houses</h2>
+  <div class="grid">
+    <figure><img loading="lazy" src="renders/site/wind-tower-hero-B.jpg" alt=""><figcaption><b>Wind tower.</b> Three slabs that fall alone and stand together. 7.5 m, no fan.</figcaption></figure>
+    <figure><img loading="lazy" src="renders/site/shade-canopy-hero-A.jpg" alt=""><figcaption><b>Shade canopy.</b> A sail 6.3 m up on three leaning poles.</figcaption></figure>
+    <figure><img loading="lazy" src="renders/site/water-court-hero-A.jpg" alt=""><figcaption><b>Water court.</b> Three round basins and their turning lids.</figcaption></figure>
+    <figure><img loading="lazy" src="renders/site/bridge-hero-A.jpg" alt=""><figcaption><b>Bridge.</b> Three arms over the wash, each leaf resting on the next.</figcaption></figure>
+    <figure><img loading="lazy" src="renders/site/sky-room-hero-A.jpg" alt=""><figcaption><b>Sky room.</b> Three canvas petals over the middle of the bridge.</figcaption></figure>
+    <figure><img loading="lazy" src="renders/site/garden-hero-A.jpg" alt=""><figcaption><b>Garden.</b> A triangle 33 m a side, laid out the way desert plants grow.</figcaption></figure>
+    <figure><img loading="lazy" src="renders/units/kitchen-unit-hero-A.jpg" alt=""><figcaption><b>Kitchen unit.</b> Three counters, three cooks. It plugs into a socket in the floor.</figcaption></figure>
+    <figure><img loading="lazy" src="renders/units/bathroom-unit-hero-A.jpg" alt=""><figcaption><b>Bathroom unit.</b> Shower, basin and toilet round one core.</figcaption></figure>
+  </div>
+</section>
+
+<section class="files">
+  <h2>Open it up</h2>
+  <div class="cols">
+    <ul>
+      <li><a href="drawings/specification.pdf">Specification, 105 pages</a></li>
+      <li><a href="drawings/houses-52-sheets.pdf">The two main houses, 52 sheets</a></li>
+      <li><a href="drawings/tent-house-and-structures-66-sheets.pdf">Tent house and structures, 66 sheets</a></li>
+      <li><a href="drawings/furniture-2-sheets.pdf">Furniture, 2 sheets</a></li>
+      <li><a href="drawings/bolts-and-voltage-7-sheets.pdf">The joint and the power ring, 7 sheets</a></li>
+      <li><a href="https://github.com/bamicallef35-netizen/heterarchy">Blender models, renders and code</a></li>
+    </ul>
+    <div>
+      <p>This is a concept design. Nothing is built, and no engineer or architect has checked it. It is not for permit or construction. The site would be Wonder Valley, east of Twentynine Palms in California. No plot is chosen.</p>
+      <p>I set the brief, the rule and the materials and made every choice. The models were built by script in Blender. The drawings, pictures and first sums were produced from the models with Claude, an AI model made by Anthropic, working to my direction.</p>
+      <p>Design, drawings and models copyright Ben Micallef, 2026. <a href="https://github.com/bamicallef35-netizen">More of my work</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<script type="module" src="web/page.js"></script>
+</body>
+</html>

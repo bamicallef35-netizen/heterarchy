@@ -1,0 +1,35 @@
+part,material,longest mm,middle mm,shortest mm,drawn volume litres,estimated weight kg,note
+sky_room_crank,maroon_ebicha,345,234,52,0.26,2.1,
+sky_room_crank_grip,timber_dark,129,38,38,0.11,0.1,
+sky_room_hinge_saddles_1,bright_steel,4880,60,20,0.48,3.8,
+sky_room_hinge_saddles_2,bright_steel,4880,60,20,0.48,3.8,
+sky_room_hinge_saddles_3,bright_steel,4880,60,20,0.48,3.8,
+sky_room_petal_1,black_steel,6880,2020,136,30.26,66.5,tubes drawn solid; taken as 28%
+sky_room_petal_2,black_steel,6880,2020,136,30.26,66.5,tubes drawn solid; taken as 28%
+sky_room_petal_3,black_steel,6880,2020,136,30.26,66.5,tubes drawn solid; taken as 28%
+sky_room_petal_arm_1,black_steel,1940,202,130,19.66,38.6,arm drawn solid; a hollow section 100 x 100 x 6 taken as 25%
+sky_room_petal_arm_2,black_steel,1940,202,130,19.66,38.6,arm drawn solid; a hollow section 100 x 100 x 6 taken as 25%
+sky_room_petal_arm_3,black_steel,1940,202,130,19.66,38.6,arm drawn solid; a hollow section 100 x 100 x 6 taken as 25%
+sky_room_petal_canvas_1,canvas_maroon,6593,1903,3,18.82,5.7,"coated cloth, taken as 0.9 kg/m2 (6.3 m2)"
+sky_room_petal_canvas_2,canvas_maroon,6593,1903,3,18.82,5.7,"coated cloth, taken as 0.9 kg/m2 (6.3 m2)"
+sky_room_petal_canvas_3,canvas_maroon,6593,1903,3,18.82,5.7,"coated cloth, taken as 0.9 kg/m2 (6.3 m2)"
+sky_room_petal_ram_1_body,black_steel,714,45,32,0.34,1.6,ram
+sky_room_petal_ram_1_rod,bright_steel,686,18,18,0.17,0.8,ram
+sky_room_petal_ram_2_body,black_steel,714,45,32,0.34,1.6,ram
+sky_room_petal_ram_2_rod,bright_steel,686,18,18,0.17,0.8,ram
+sky_room_petal_ram_3_body,black_steel,714,45,32,0.34,1.6,ram
+sky_room_petal_ram_3_rod,bright_steel,686,18,18,0.17,0.8,ram
+sky_room_post_1,black_steel,2799,300,210,17.02,133.6,
+sky_room_post_2,black_steel,2799,300,210,17.02,133.6,
+sky_room_post_3,black_steel,2799,300,210,17.02,133.6,
+sky_room_pump_box,black_steel,140,140,140,2.64,6.2,pump drawn solid; taken as 30%
+sky_room_pump_socket,bright_steel,54,54,46,0.07,0.5,
+sky_room_ram_bracket_1,black_steel,420,220,68,0.82,6.5,
+sky_room_ram_bracket_2,black_steel,420,220,68,0.82,6.5,
+sky_room_ram_bracket_3,black_steel,420,219,68,0.82,6.5,
+sky_room_ring_beam_1,black_steel,6985,200,100,31.74,249.1,
+sky_room_ring_beam_2,black_steel,6985,200,100,31.74,249.1,
+sky_room_ring_beam_3,black_steel,6985,200,100,31.74,249.1,
+sky_room_storm_bolt_1,bright_steel,80,18,18,0.02,0.2,
+sky_room_storm_bolt_2,bright_steel,80,18,18,0.02,0.2,
+sky_room_storm_bolt_3,bright_steel,80,18,18,0.02,0.2,

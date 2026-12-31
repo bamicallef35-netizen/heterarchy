@@ -1,0 +1,71 @@
+part,material,longest mm,middle mm,shortest mm,drawn volume litres,estimated weight kg,note
+shade_canopy_anchor_arm_1,concrete_slab,2150,1200,600,1393.85,3345.2,
+shade_canopy_anchor_arm_2,concrete_slab,2150,1200,600,1393.85,3345.2,
+shade_canopy_anchor_arm_3,concrete_slab,2150,1200,600,1393.85,3345.2,
+shade_canopy_arm_seat_1,timber_dark,530,470,40,8.0,5.6,
+shade_canopy_arm_seat_2,timber_dark,530,470,40,8.0,5.6,
+shade_canopy_arm_seat_3,timber_dark,530,470,40,8.0,5.6,
+shade_canopy_centre_tie,bright_steel,4617,10,10,0.34,0.9,chain: taken as 35% of the drawn rod
+shade_canopy_centre_tie_spring,black_steel,460,40,40,0.48,3.8,
+shade_canopy_crank,maroon_ebicha,345,234,52,0.26,2.1,
+shade_canopy_crank_grip,timber_dark,129,38,38,0.11,0.1,
+shade_canopy_foot_shoe_1,black_steel,400,400,180,20.54,161.2,
+shade_canopy_foot_shoe_2,black_steel,400,400,180,20.54,161.2,
+shade_canopy_foot_shoe_3,black_steel,400,400,180,20.54,161.2,
+shade_canopy_footing_1,concrete_slab,2090,1819,900,2577.94,6187.1,
+shade_canopy_footing_2,concrete_slab,2090,1819,900,2577.94,6187.1,
+shade_canopy_footing_3,concrete_slab,2090,1819,900,2577.94,6187.1,
+shade_canopy_furling_line_1,canvas_natural,5775,3420,2138,0.32,0.0,cord
+shade_canopy_furling_line_2,canvas_natural,5775,3559,1898,0.32,0.0,cord
+shade_canopy_furling_line_3,canvas_natural,5775,4028,147,0.32,0.0,cord
+shade_canopy_line_cleat_1,black_steel,180,62,60,0.35,2.8,
+shade_canopy_line_cleat_2,black_steel,180,62,60,0.35,2.8,
+shade_canopy_line_cleat_3,black_steel,180,62,60,0.35,2.8,
+shade_canopy_pole_1,black_steel,12210,330,330,619.31,1100.2,pole drawn solid and listed under steel; a spun hollow concrete pole 12 m long with its steel foot and head taken as 1.1 t
+shade_canopy_pole_2,black_steel,12210,330,330,619.31,1100.2,pole drawn solid and listed under steel; a spun hollow concrete pole 12 m long with its steel foot and head taken as 1.1 t
+shade_canopy_pole_3,black_steel,12210,330,330,619.31,1100.2,pole drawn solid and listed under steel; a spun hollow concrete pole 12 m long with its steel foot and head taken as 1.1 t
+shade_canopy_rain_stone,concrete_slab,1590,1386,800,1235.45,2965.1,
+shade_canopy_rain_stone_eye,black_steel,102,44,44,0.09,0.7,
+shade_canopy_ring_rope_1,bright_steel,4359,2523,1250,0.55,2.4,wire rope: 55% of the drawn circle is steel
+shade_canopy_ring_rope_2,bright_steel,5029,1250,12,0.55,2.4,wire rope: 55% of the drawn circle is steel
+shade_canopy_ring_rope_3,bright_steel,4359,2523,1250,0.55,2.4,wire rope: 55% of the drawn circle is steel
+shade_canopy_sail_boom_1,black_steel,6821,3961,40,9.71,76.2,
+shade_canopy_sail_boom_2,black_steel,6821,3961,40,9.71,76.2,
+shade_canopy_sail_boom_3,black_steel,7853,40,40,9.71,76.2,
+shade_canopy_sail_boom_hanger_1a,bright_steel,54,37,19,0.0,0.0,
+shade_canopy_sail_boom_hanger_1b,bright_steel,54,37,19,0.0,0.0,
+shade_canopy_sail_boom_hanger_2a,bright_steel,54,37,19,0.0,0.0,
+shade_canopy_sail_boom_hanger_2b,bright_steel,54,37,19,0.0,0.0,
+shade_canopy_sail_boom_hanger_3a,bright_steel,58,19,10,0.0,0.0,
+shade_canopy_sail_boom_hanger_3b,bright_steel,58,19,10,0.0,0.0,
+shade_canopy_sail_panel_1,canvas_maroon,7853,156,3,1.96,9.8,"coated shade cloth, taken as 0.9 kg/m2 of its full area (10.9 m2)"
+shade_canopy_sail_panel_2,canvas_maroon,7853,2598,3,32.63,9.8,"coated shade cloth, taken as 0.9 kg/m2 of its full area (10.9 m2)"
+shade_canopy_sail_panel_3,canvas_maroon,7853,2598,3,32.63,9.8,"coated shade cloth, taken as 0.9 kg/m2 of its full area (10.9 m2)"
+shade_canopy_sail_ring,black_steel,400,400,42,1.06,8.3,
+shade_canopy_stay_1a,bright_steel,5655,3295,2681,1.4,6.0,wire rope: 55% of the drawn circle is steel
+shade_canopy_stay_1b,bright_steel,5655,3295,2681,1.4,6.0,wire rope: 55% of the drawn circle is steel
+shade_canopy_stay_2a,bright_steel,5655,4183,687,1.4,6.0,wire rope: 55% of the drawn circle is steel
+shade_canopy_stay_2b,bright_steel,5655,4183,687,1.4,6.0,wire rope: 55% of the drawn circle is steel
+shade_canopy_stay_3a,bright_steel,5655,3960,1527,1.4,6.0,wire rope: 55% of the drawn circle is steel
+shade_canopy_stay_3b,bright_steel,5655,3960,1527,1.4,6.0,wire rope: 55% of the drawn circle is steel
+shade_canopy_stay_anchor_1,black_steel,252,252,229,0.89,6.9,
+shade_canopy_stay_anchor_2,black_steel,229,206,206,0.89,6.9,
+shade_canopy_stay_anchor_3,black_steel,232,232,229,0.89,6.9,
+shade_canopy_stay_pin_1,bright_steel,91,79,21,0.03,0.3,
+shade_canopy_stay_pin_2,bright_steel,102,37,21,0.03,0.3,
+shade_canopy_stay_pin_3,bright_steel,101,55,21,0.03,0.3,
+shade_canopy_stay_rigging_screw_1a,black_steel,302,189,157,0.17,1.3,
+shade_canopy_stay_rigging_screw_1b,black_steel,302,189,157,0.17,1.3,
+shade_canopy_stay_rigging_screw_2a,black_steel,302,232,60,0.17,1.3,
+shade_canopy_stay_rigging_screw_2b,black_steel,302,232,60,0.17,1.3,
+shade_canopy_stay_rigging_screw_3a,black_steel,302,222,101,0.17,1.3,
+shade_canopy_stay_rigging_screw_3b,black_steel,302,222,101,0.17,1.3,
+shade_canopy_top_rope_1_a,bright_steel,7887,4567,24,1.79,7.7,wire rope: 55% of the drawn circle is steel
+shade_canopy_top_rope_1_b,bright_steel,7887,4567,24,1.79,7.7,wire rope: 55% of the drawn circle is steel
+shade_canopy_top_rope_2_a,bright_steel,7887,4567,24,1.79,7.7,wire rope: 55% of the drawn circle is steel
+shade_canopy_top_rope_2_b,bright_steel,7887,4567,24,1.79,7.7,wire rope: 55% of the drawn circle is steel
+shade_canopy_top_rope_3_a,bright_steel,9093,24,24,1.79,7.7,wire rope: 55% of the drawn circle is steel
+shade_canopy_top_rope_3_b,bright_steel,9093,24,24,1.79,7.7,wire rope: 55% of the drawn circle is steel
+shade_canopy_winch_pad,concrete_slab,594,520,450,105.22,252.5,
+shade_canopy_winch_post,black_steel,979,140,138,11.0,86.4,
+shade_canopy_winch_socket,bright_steel,54,54,46,0.07,0.5,

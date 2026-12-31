@@ -1,0 +1,72 @@
+part,material,longest mm,middle mm,shortest mm,drawn volume litres,estimated weight kg,note
+bridge_eye_grating,black_steel,996,863,38,16.38,45.0,grating drawn as a plate; taken as 35%
+bridge_gate,maroon_ebicha,2510,950,88,15.32,120.2,
+bridge_gate_canvas,canvas_maroon,1789,829,3,4.45,1.6,"coated cloth, taken as 1.1 kg/m2 of its true area (1.5 m2)"
+bridge_gate_post,black_steel,1351,60,60,3.8,14.9,tube
+bridge_gate_tail_canvas,canvas_maroon,829,399,3,0.99,0.4,"coated cloth, taken as 1.1 kg/m2 of its true area (0.3 m2)"
+bridge_leaf_1_abutment,concrete_slab,2100,1223,900,2311.47,5547.5,
+bridge_leaf_1_box_girder,black_steel,11943,1500,725,716.39,7022.3,plates of 16 and 12 mm as drawn; a quarter added for the stiffeners and diaphragms that are not drawn
+bridge_leaf_1_deck_plank_1,concrete_panel,561,324,100,9.2,22.1,
+bridge_leaf_1_deck_plank_10,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_1_deck_plank_11,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_1_deck_plank_12,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_1_deck_plank_13,concrete_panel,1800,892,174,160.56,385.3,
+bridge_leaf_1_deck_plank_14,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_1_deck_plank_2,concrete_furniture,1800,892,100,117.49,282.0,
+bridge_leaf_1_deck_plank_3,concrete_panel,1800,892,100,160.56,385.3,
+bridge_leaf_1_deck_plank_4,concrete_panel,1800,892,100,160.56,385.3,
+bridge_leaf_1_deck_plank_5,concrete_panel,1800,892,100,160.56,385.3,
+bridge_leaf_1_deck_plank_6,concrete_panel,1800,892,100,160.56,385.3,
+bridge_leaf_1_deck_plank_7,concrete_panel,1800,892,100,154.62,371.1,
+bridge_leaf_1_deck_plank_8,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_1_deck_plank_9,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_1_far_guard,black_steel,11950,2049,243,111.65,438.2,tubes drawn solid; taken as 50%
+bridge_leaf_1_far_handrail,timber_dark,11950,565,40,14.85,10.4,
+bridge_leaf_1_landing_and_ramp,concrete_slab,7194,1800,775,7368.13,17683.5,
+bridge_leaf_1_near_guard,black_steel,7750,2049,242,71.02,278.7,tubes drawn solid; taken as 50%
+bridge_leaf_1_near_handrail,timber_dark,7750,565,40,9.63,6.7,
+bridge_leaf_1_seat_for_leaf_2,maroon_ebicha,1878,815,410,24.75,194.3,
+bridge_leaf_2_abutment,concrete_slab,2100,1223,900,2311.47,5547.5,
+bridge_leaf_2_box_girder,black_steel,11943,1500,725,716.39,7022.3,plates of 16 and 12 mm as drawn; a quarter added for the stiffeners and diaphragms that are not drawn
+bridge_leaf_2_deck_plank_1,concrete_panel,561,324,100,9.2,22.1,
+bridge_leaf_2_deck_plank_10,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_2_deck_plank_11,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_2_deck_plank_12,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_2_deck_plank_13,concrete_panel,1800,892,174,160.56,385.3,
+bridge_leaf_2_deck_plank_14,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_2_deck_plank_2,concrete_furniture,1800,892,100,117.49,282.0,
+bridge_leaf_2_deck_plank_3,concrete_panel,1800,892,100,160.56,385.3,
+bridge_leaf_2_deck_plank_4,concrete_panel,1800,892,100,160.56,385.3,
+bridge_leaf_2_deck_plank_5,concrete_panel,1800,892,100,160.56,385.3,
+bridge_leaf_2_deck_plank_6,concrete_panel,1800,892,100,160.56,385.3,
+bridge_leaf_2_deck_plank_7,concrete_panel,1800,892,100,154.62,371.1,
+bridge_leaf_2_deck_plank_8,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_2_deck_plank_9,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_2_far_guard,black_steel,11950,2049,243,111.65,438.2,tubes drawn solid; taken as 50%
+bridge_leaf_2_far_handrail,timber_dark,11950,565,40,14.85,10.4,
+bridge_leaf_2_landing_and_ramp,concrete_slab,7194,1800,775,7368.13,17683.5,
+bridge_leaf_2_near_guard,black_steel,7750,2049,242,71.02,278.7,tubes drawn solid; taken as 50%
+bridge_leaf_2_near_handrail,timber_dark,7750,565,40,9.63,6.7,
+bridge_leaf_2_seat_for_leaf_3,maroon_ebicha,1878,815,410,24.75,194.3,
+bridge_leaf_3_abutment,concrete_slab,2100,1223,900,2311.47,5547.5,
+bridge_leaf_3_box_girder,black_steel,11943,1500,725,716.39,7022.3,plates of 16 and 12 mm as drawn; a quarter added for the stiffeners and diaphragms that are not drawn
+bridge_leaf_3_deck_plank_1,concrete_panel,561,324,100,9.2,22.1,
+bridge_leaf_3_deck_plank_10,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_3_deck_plank_11,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_3_deck_plank_12,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_3_deck_plank_13,concrete_panel,1800,892,174,160.56,385.3,
+bridge_leaf_3_deck_plank_14,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_3_deck_plank_2,concrete_furniture,1800,892,100,117.49,282.0,
+bridge_leaf_3_deck_plank_3,concrete_panel,1800,892,100,160.56,385.3,
+bridge_leaf_3_deck_plank_4,concrete_panel,1800,892,100,160.56,385.3,
+bridge_leaf_3_deck_plank_5,concrete_panel,1800,892,100,160.56,385.3,
+bridge_leaf_3_deck_plank_6,concrete_panel,1800,892,100,160.56,385.3,
+bridge_leaf_3_deck_plank_7,concrete_panel,1800,892,100,154.62,371.1,
+bridge_leaf_3_deck_plank_8,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_3_deck_plank_9,concrete_furniture,1800,892,174,160.56,385.3,
+bridge_leaf_3_far_guard,black_steel,11950,2049,243,111.65,438.2,tubes drawn solid; taken as 50%
+bridge_leaf_3_far_handrail,timber_dark,11950,565,40,14.85,10.4,
+bridge_leaf_3_landing_and_ramp,concrete_slab,7194,1800,775,7368.13,17683.5,
+bridge_leaf_3_near_guard,black_steel,7750,2049,242,71.02,278.7,tubes drawn solid; taken as 50%
+bridge_leaf_3_near_handrail,timber_dark,7750,565,40,9.63,6.7,
+bridge_leaf_3_seat_for_leaf_1,maroon_ebicha,1878,815,410,24.75,194.3,

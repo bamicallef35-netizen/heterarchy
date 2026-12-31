@@ -1,0 +1,270 @@
+HETERARCHY: TWO DESERT HOUSES
+First sums for issue B of the concept set, 26 December 2026
+
+CONCEPT DESIGN. Not checked by an engineer or an architect.
+These are first sums: simple models, no safety factors, no load combinations.
+A licensed engineer has to redo every one of them before anything is built.
+
+HOW TO READ THIS FILE
+  Each line: kind, name, value, unit, how the value was got.
+  Kinds:  L  looked up at a source (sheets G-03 and G-06 name the sources)
+          C  calculated from the models or from other lines
+          E  estimated or chosen
+          U  unknown: could not be found or worked out here
+  Weights come from the parts lists of square house version 10 and circle
+  house version 9. Forces in kN, stresses in MPa, energy in kWh.
+  Earthquake forces for everything that holds a moving part are taken at 1.19
+  times the weight, with no reduction.
+  Wind is taken at 120 mph, the highest speed the county's bulletin names, and
+  shown at 96 mph beside it. A real plot gets its own speed.
+  The sheets that use these numbers: ST-02 earthquake, ST-03 wind, ST-04 roof
+  seat, ST-05 bolted joints, SV-05 cooling and batteries, SV-06 and SV-07 fire
+  sprinklers.
+
+
+== SITE VALUES
+L  SDS                                                  1.19 g        USGS design values for Twentynine Palms, default site class (looked up earlier)
+L  SD1                                                  0.87 g        same source
+L  R                                                    3.25 -        ASCE 7 Table 12.2-1, steel ordinary concentrically braced frames; allowed to 35 ft in design category D
+L  omega                                                 2.0 -        same table: overstrength factor
+C  Cs_design                                           0.366 g        SDS / R, importance 1.0; short building, so the flat part of the spectrum rules
+C  Cs_over                                             0.732 g        design level x overstrength 2: used for pins, stops and anchors
+C  Cs_elastic                                           1.19 g        no reduction at all (R = 1): the upper bound
+C  Ev                                                  0.238 g        vertical part 0.2 x SDS; holding-down uses 0.9 - 0.2 SDS of the weight
+L  wind_speed_used                                      53.6 m/s      120 mph: the value San Bernardino County sets wherever the ASCE hazard tool shows a special wind region (bulletin IB-0003). The plot is not chosen, so the highest value the bulletin names is used
+L  wind_speed_compare                                   42.9 m/s      96 mph: what Adelanto, a desert city in the same county, publishes for ordinary buildings, exposure C
+L  wind_exposure                                           C          county bulletin IB-0003: exposure C at least, everywhere in the county
+C  Ke                                                  0.931 -        ground height factor at 1,975 ft: exp(-0.0000362 x 1975)
+C  q_120                                               1.396 kPa      0.613 Kz Kzt Ke V^2 with Kz 0.85 (up to 4.6 m, exposure C)
+C  q_96                                                0.893 kPa      same at 96 mph
+C  qKd_120                                             1.187 kPa      x directionality 0.85
+C  qKd_96                                              0.759 kPa      x directionality 0.85
+
+== SQUARE HOUSE: A ROLLING ROOM IN AN EARTHQUAKE
+C  room_weight                                       157.215 kN       parts list (heterarchy_v10_square_house_parts_list.csv): volume x density of every part of the dining room
+C  room_cog_above_rail                                 1.629 m        centre of gravity from the model, above the rail top
+C  room_V_design                                      57.565 kN       0.366 x weight
+C  room_V_over                                        115.13 kN       0.732 x weight
+C  room_V_elastic                                    187.086 kN       1.19 x weight
+C  pin_force                                          93.543 kN       along the track, elastic level, shared by two pins set mirror-wise about the room middle
+C  pin_shear                                          74.439 MPa      force / area of a 40 mm pin
+C  pin_bending                                       416.859 MPa      force x 28 mm (from the new shoe under the wall down to the middle of the lock plate) / section modulus
+E  pin_steel_yield                                     650.0 MPa      quenched and tempered steel 42CrMo4 for bars to 40 mm; ordinary S355 would be past yield at the fibre
+C  pin_use                                             0.641 -        bending / yield
+C  pin_bearing_plate                                 116.929 MPa      on the 20 mm lock plate
+C  v9_one_pin_couple                                 526.647 kN m     version 9 had one pin 2.8 m off the middle line: the same force would twist the room with this couple
+C  v9_pin_lever                                        0.208 m        in version 9 the lowest guide was 208 mm above the lock plate
+C  v9_pin_bending                                   6193.335 MPa      so the old pin would have bent: it only parked the room
+C  arm_moment                                         45.836 kN m     pin force x 0.49 m from the beam face
+C  arm_bending                                       141.406 MPa      hollow section 250 x 100 x 8 on its flat
+C  arm_twist                                          20.767 kN m     the pin force acts 222 mm above the middle of the arm
+C  arm_twist_stress                                   58.296 MPa      closed section: T / (2 x enclosed area x wall)
+C  arm_anchor_pull                                    71.619 kN       four cast-in anchors 320 mm apart on the side of the track beam: two pull
+C  pedestal_bending                                  115.336 MPa      block 120 x 78 mm with the pin hole, 172 mm from the arm up to the pin force
+C  step_tie_bending                                   36.073 MPa      court side: two ties from the step unit to the track beam, each held at both ends, 0.5 m long
+C  arm_anchor_pull_over                               44.073 kN       the same at the overstrength level
+C  shoe_force                                         93.543 kN       across the track, elastic level, on two shoes
+C  shoe_leg_bending                                  238.248 MPa      leg 100 x 35 mm, lever 52 mm
+C  shoe_bearing                                       37.417 MPa      leg against the side of the rail, 100 x 25 mm
+C  v9_flange_ratio                                     1.798 -        version 9 relied on 12 mm wheel flanges: side force / wheel load. Above about 1 a flange climbs the rail
+C  v9_claw_side                                          5.8 kN       what one 8 mm keeper claw holds sideways before it yields (160 x 8 leg, lever 105 mm)
+C  rock_arm_3pt                                         0.61 m        three-point support: distance from the centre of gravity to the edge it would tip about
+C  rock_starts                                         0.248 g        side force at which a room on three points starts to rock: this is below the design earthquake, so rock stops are added
+C  claw_pull_along_design                                0.0 kN       (V x 1.63 m - 0.66 W x 1.275 m) / 2.55 m, on two claws
+C  claw_pull_along_over                               10.755 kN       (V x 1.63 m - 0.66 W x 1.275 m) / 2.55 m, on two claws
+C  claw_pull_along_elastic                            33.738 kN       (V x 1.63 m - 0.66 W x 1.275 m) / 2.55 m, on two claws
+C  claw_pull_across_design                               0.0 kN       (V x 1.63 m - 0.66 W x 2.1 m) / 4.2 m, on two claws
+C  claw_pull_across_over                                 0.0 kN       (V x 1.63 m - 0.66 W x 2.1 m) / 4.2 m, on two claws
+C  claw_pull_across_elastic                           10.262 kN       (V x 1.63 m - 0.66 W x 2.1 m) / 4.2 m, on two claws
+C  claw_capacity                                        38.0 kN       keeper angle 8 mm bending over 20 mm (elastic): the weaker of claw and angle
+C  rock_stop_load                                     59.757 kN       extra load on one rock stop at the elastic level
+C  wheel_load_static                                  19.652 kN       eight wheels
+C  wheel_load_quake                                   49.531 kN       elastic level, rocking along the track
+C  slide_demand                                       49.599 kN       0.7 x 0.366 x (room + its two track beams)
+E  slide_resist                                       52.248 kN       0.6 x weight x friction 0.45 (friction is an assumption until the ground is tested)
+C  fixed_room_weight                                 151.513 kN       parts list
+C  trough_weight                                      27.673 kN       parts list: one trough part
+E  trough_force                                       27.673 kN       a part high on the building: taken as 1.0 x its weight (between the formulas of the 2016 and 2022 standard)
+C  trough_dowel_shear                                  6.918 kN       four 20 mm dowels through the stools
+C  fixed_overturn                                    417.849 kN m     elastic level: room at 1.66 m and one trough at 3.6 m
+C  fixed_block_pull                                   52.276 kN       pull on each of two bearing blocks: needs two M20 anchors a block
+C  room_wind_along_120                                22.303 kN       q Kd x gust 0.85 x (0.8 + 0.5) x long side 5.4 x 3.15 m
+C  room_wind_across_120                               12.391 kN       same on the 3.0 m end
+C  room_wind_along_96                                 14.274 kN       q Kd x gust 0.85 x (0.8 + 0.5) x long side 5.4 x 3.15 m
+C  room_wind_across_96                                  7.93 kN       same on the 3.0 m end
+C  room_roll_resistance                                  1.5 kN       from the earlier sums: what it takes to roll a room
+C  room_wind_push_ratio                                9.516 -        wind at 96 mph / rolling resistance: an unlocked room would be blown along its track
+C  trough_dead                                         1.752 kPa      weight of a trough room part / its plan 2.7 x 5.85 m
+E  trough_uplift                                       1.424 kPa      an open roof above another roof: net coefficient about 1.2 (from memory of the standard)
+C  trough_margin                                       1.107 -        0.9 x dead / uplift
+C  paver_weight                                        1.128 kPa      50 mm concrete pavers
+E  paver_corner_suction                                3.797 kPa      corner zone of a flat roof, coefficient about -3.2 for a small area (ASCE 7-16 figure, from memory): loose pavers there need clips or straps
+
+== CIRCLE HOUSE: EARTHQUAKE
+C  roof_weight                                        129.13 kN       parts list: two skins and the foam
+C  ring_posts_weight                                  15.074 kN       parts list
+C  wall_weight                                       145.308 kN       parts list: the turning wall with doors, windows, girder and wheels
+C  core_weight                                       149.912 kN       parts list
+C  base_weight                                       598.075 kN       parts list
+C  roof_V_elastic                                    171.603 kN       1.19 x (roof + ring): taken with no reduction, because the path is not ductile
+C  roof_dowel_shear                                   45.519 MPa      three 40 mm dowels between the core head and a solid hub in the roof
+C  core_moment                                       882.644 kN m     roof force at 2.95 m and the core itself at 2.11 m above its foot
+C  core_bending                                        2.535 MPa      tube 2.44 m across, wall 120 mm; divided by 0.72 for the door opening (estimate)
+C  core_steel                                       1556.691 mm2      vertical bars on the pulled side: M / (0.9 x 420 MPa x 1.5 m): ordinary reinforcement
+C  wall_V_elastic                                    172.916 kN       1.19 x wall
+C  wall_wheel_side                                    28.819 kN       a rigid ring on 12 wheels: most loaded wheel takes 2V/12 sideways
+C  wall_wheel_ratio                                    3.595 -        side force / wheel load in version 8: the flanges would climb
+C  wall_stop_force                                    57.639 kN       six new stop shoes: most loaded takes 2V/6
+C  wall_stop_bending                                  116.99 MPa      shoe 193 x 55 mm hanging 0.2 m below the girder
+C  wall_overturn_ratio                                 0.624 -        overturning / restoring: below 1, so the wall does not lift
+C  drum_weight                                        1037.5 kN       base, core, roof, ring, posts and wall of one drum
+C  drum_slide_demand                                 265.919 kN       usual check 0.7 x 0.366 x weight
+E  drum_slide_resist                                 280.125 kN       0.6 x weight x friction 0.45; the three ground ties add 124 kN each
+
+== CIRCLE HOUSE: WIND ON A ROUND ROOF
+C  roof_area                                         101.365 m2       round, 11.36 m across (the bite is ignored)
+E  roof_uplift_coeff                                   0.763 -        average upward coefficient: top suction -0.9 / -0.5 / -0.3 with distance from the windward edge, gust 0.85, +0.18 inside the wall, +0.8 under the windward overhang
+C  roof_uplift_120                                    91.822 kN       q Kd x coefficient x area
+C  roof_uplift_moment_120                            128.711 kN m     the uplift is strongest at the windward edge
+C  post_net_120                                       -4.116 kN       0.9 x dead on one post - its share of uplift - moment / (3 x 4.8 m). Negative means the post is pulled
+C  roof_uplift_96                                     58.766 kN       q Kd x coefficient x area
+C  roof_uplift_moment_96                              82.375 kN m     the uplift is strongest at the windward edge
+C  post_net_96                                         2.573 kN       0.9 x dead on one post - its share of uplift - moment / (3 x 4.8 m). Negative means the post is pulled
+C  roof_dead                                           1.274 kPa      weight / area
+E  roof_edge_net_120                                   1.227 kPa      edge strip: coefficient about 2.0 up (top and underside of an overhang) less 0.9 x dead
+C  roof_clamp_pull                                     3.391 kN       24 clamps round the ring, each holding a 2.2 m wide strip
+C  wall_wind                                          15.089 kN       round wall 7.8 x 2.74 m, shape factor 0.7: far below the earthquake force
+
+== CIRCLE HOUSE: THE ROOF SEAT
+L  ring_W                                              199.0 cm3      square hollow section 150 x 150 x 8, hot finished: handbook value. Issue A used 204 (sharp corners)
+C  ring_M_6posts_model                                10.096 kN m     frame model, six posts: checks the model against the formula 0.0931 w R^2 = 10.1
+C  ring_post_load                                     23.666 kN       each of six posts
+C  ring_M_5posts                                      40.344 kN m     one support gone and no seat: the ring bridges 120 degrees
+C  ring_stress_5posts                                202.733 MPa      bending / 199 cm3
+C  ring_T_5posts                                      12.002 kN m     twisting in the ring
+C  ring_T_stress_5posts                                 37.2 MPa      T / (2 x enclosed area x wall)
+C  ring_sag_5posts                                   122.647 mm       sag at the missing support
+C  ring_post_max_5posts                               43.604 kN       the neighbours of the missing post
+C  seat_stiffness                                      1.283 kN/mm    arm bending + post bending (post held at foot and head)
+C  seat_load                                          20.572 kN       frame model: five posts and the seat as a spring. The seat is softer than a post, so it takes less than a post
+C  seat_share                                          0.869 -        seat load / load of a post
+C  ring_M_with_seat                                   14.051 kN m     largest bending in the ring
+C  ring_stress_with_seat                              70.608 MPa      bending / 199 cm3
+C  seat_sag                                           16.036 mm       how far the ring joint comes down on the seat
+C  gallows_moment                                     28.801 kN m     seat load x 1.40 m
+C  gallows_post_load                                  44.238 kN       its own roof + the seat
+C  gallows_post_stress                               163.858 MPa      round hollow section 168.3 x 10: bending + thrust
+C  old_post_stress_if_kept                            433.73 MPa      the 114.3 x 8 post of version 8 would not do: far past yield
+C  gallows_arm_stress                                144.728 MPa      arm: square hollow section 150 x 150 x 8
+C  gallows_anchor_pull                                46.542 kN       four anchors 250 mm apart under the post foot: two pull
+C  gallows_top_push                                   11.755 kN       second path: sideways push into the post head, if the foot were a hinge
+C  v8_seat_note                                          rim          in version 8 each roof had its own post 0.5 m behind the seat, so the seat carried almost nothing, and what it did carry went into a 25 mm rim: the roofs did not truly rest on each other
+
+== THE THIN STEEL WALL AT THE THREE-BEAM JOINTS
+C  wing_weight                                      1048.753 kN       issue A value 1 033 kN, scaled by the weight of the three wings in the version 10 parts list against version 9
+C  square_tie_force                                  124.802 kN       footing-tie rule: SDS/10 of the wing weight
+C  square_tie_bending                                 23.351 kN m     issue A statics, scaled
+C  square_tie_stress                                 117.769 MPa      pull and bending together, scaled
+C  square_tie_push                                    29.442 kN       push along each wing, scaled
+C  square_tie_along                                  128.226 kN       force along the tie at its anchor: statics of issue A, weight of version 10
+C  square_tie_across                                   6.498 kN       force across the tie at its anchor
+C  circle_tie_joint_force                             71.591 kN       statics of three ties, each ending on the next: 124 kN tie force (issue A), wall 200 x 10
+C  circle_tie_wall_pull                               35.796 kN       part of it that pulls straight out of the wall, on four bolts
+C  circle_tie_wall_shear                                62.0 kN       part along the wall
+C  circle_tie_bolt_pull                                8.949 kN       a bolt
+C  circle_tie_bolt_shear                                15.5 kN       a bolt
+C  circle_tie_wall_yield                             111.527 kN       what the wall holds at one bolt before it dishes: a fan of yield lines, pi x yield x thickness squared
+C  circle_tie_wall_punch                             238.243 kN       punching round the washer
+C  circle_tie_wall_use                                  0.08 -        bolt pull / the smaller of the two
+C  circle_tie_bearing_use                              0.137 -        bolt shear / bearing strength of a 20 mm bolt in this wall
+C  square_tie_joint_force                             74.126 kN       statics of three ties, each ending on the next: 128.2 kN along and 6.5 kN across at the anchor (statics of issue A, weight of version 10), wall 120 x 8
+C  square_tie_wall_pull                               40.264 kN       part of it that pulls straight out of the wall, on four bolts
+C  square_tie_wall_shear                              62.237 kN       part along the wall
+C  square_tie_bolt_pull                               10.066 kN       a bolt
+C  square_tie_bolt_shear                              15.559 kN       a bolt
+C  square_tie_wall_yield                              71.377 kN       what the wall holds at one bolt before it dishes: a fan of yield lines, pi x yield x thickness squared
+C  square_tie_wall_punch                             190.594 kN       punching round the washer
+C  square_tie_wall_use                                 0.141 -        bolt pull / the smaller of the two
+C  square_tie_bearing_use                              0.172 -        bolt shear / bearing strength of a 20 mm bolt in this wall
+E  blind_bolt_pull                                      60.0 kN       working value for an M20 expanding blind bolt in tension; makers publish higher figures: to confirm with the maker
+C  circle_tie_bolt_use                                 0.149 -        bolt pull / 60 kN
+C  node_wall_yield                                    71.377 kN       demonstration node, wall 150 x 8: pull-out at one bolt
+C  node_bearing                                        90.24 kN       bearing strength at one M20 bolt in the 8 mm wall
+C  node_load_limit_bearing                           179.582 kN       load P on the node at which bolt bearing is used up (joint force 2.01 P on four bolts)
+U  node_prying                                                        pull on the upper bolts when a loaded beam end turns: needs the joint modelled or tested
+
+== COOLING AND BATTERIES
+L  cool_outdoor                                         41.1 C        Twentynine Palms, 1.0 % cooling dry bulb 106 F (Title 24 reference appendix JA2)
+L  cool_range                                           17.2 K        outdoor daily range 31 F: the design night falls to about 24 C
+E  cool_indoor                                          24.0 C        75 F inside
+L  heat_outdoor                                         -6.1 C        winter median of extremes 21 F
+E  U_wall                                               0.24 W/m2K    25 board, 125 frame with wool (half lost to the steel), 75 outer insulation, aired skin
+E  U_roof                                               0.16 W/m2K    150 insulation under pavers, shaded by the troughs
+E  U_floor                                              0.25 W/m2K    75 + 100 between steel
+L  U_glass                                              1.53 W/m2K    2025 Energy Code, climate zone 14: window U-factor 0.27 at most
+L  SHGC                                                 0.23 -        same code: solar heat gain 0.23 at most
+C  cool_room_with_window_cond                        490.773 W        walls, roof, floor and glass
+E  cool_room_with_window_sun                         355.695 W        sun through the glass
+E  cool_room_with_window_air                          79.053 W        outside air, half an air change an hour
+E  cool_room_with_window_gains                         380.0 W        people and gear
+C  cool_room_with_window                            1305.521 W        walls, roof, floor and glass 491 + sun through glass 356 + outside air 79 + 2 people and gear 380
+C  cool_room_without_window_cond                      444.38 W        walls, roof, floor and glass
+E  cool_room_without_window_sun                       96.945 W        sun through the glass
+E  cool_room_without_window_air                       79.053 W        outside air, half an air change an hour
+E  cool_room_without_window_gains                      380.0 W        people and gear
+C  cool_room_without_window                         1000.379 W        walls, roof, floor and glass 444 + sun through glass 97 + outside air 79 + 2 people and gear 380
+C  cool_kitchen_cond                                  444.38 W        walls, roof, floor and glass
+E  cool_kitchen_sun                                   96.945 W        sun through the glass
+E  cool_kitchen_air                                   79.053 W        outside air, half an air change an hour
+E  cool_kitchen_gains                                  830.0 W        people and gear
+C  cool_kitchen                                     1450.379 W        walls, roof, floor and glass 444 + sun through glass 97 + outside air 79 + 2 people and gear 830
+C  room_UA                                            29.044 W/K      heat a room loses or gains for each degree
+E  cool_unit                                             2.0 kW       one plug-in heat pump a room: 2.0 kW cooling (7,000 Btu/h class), through one wall sleeve
+C  cool_unit_margin                                    1.379 -        unit size / largest room load
+C  cool_all_rooms                                     14.591 kW       all twelve rooms at once on the design afternoon
+E  COP_afternoon                                         2.8 -        at 41 C outside
+E  COP_night                                             3.8 -        at about 29 C
+E  COP_heating                                           2.5 -        at freezing
+C  cool_room_day                                      11.479 kWh      one room kept at 24 C for the whole design day (heat, not electricity)
+C  cool_all_day_el                                    41.742 kWh      all twelve rooms all day / average COP 3.3
+C  solar_day                                            38.0 kWh      issue A: 18 panels, 8.1 kW, 6.2 sun hours
+C  house_day                                            12.5 kWh      issue A: lights, cooking, pumps for eight people
+C  cool_occupied_day_el                               17.393 kWh      five room-days: only rooms with people in them are cooled
+C  summer_day_total                                   29.893 kWh      cooling + everything else
+C  summer_margin                                       1.271 -        sun / use on the design day
+C  summer_night_el                                     5.725 kWh      four bedrooms for nine hours and two rooms for the evening, from the batteries
+C  winter_night_el                                     8.882 kWh      four bedrooms held at 20 C through a design winter night
+C  battery_need                                       19.281 kWh      (the larger night + 5 kWh for the house) / 0.72 usable
+C  battery_usable                                       21.6 kWh      30 kWh x 0.72
+C  summer_night_total                                 10.725 kWh      cooling at night + the house
+C  winter_night_total                                 13.882 kWh      heating at night + the house
+C  all_rooms_day_total                                54.242 kWh      all twelve rooms cooled all day + the house
+E  battery_chosen                                       30.0 kWh      three batteries of 10 kWh, one on each wing bus: any two cover the need
+E  winter_solar_day                                   28.553 kWh      December: about 4.7 sun hours
+C  cool_drum                                        2332.964 W        one drum: wall, roof and glass 898 + sun 345 (the wall turns its glass away from the sun) + outside air 445 + 3 people and gear
+E  cool_drum_unit                                        3.5 kW       one split heat pump a drum, 3.5 kW: inside part on the core, outside part under the roof overhang
+C  circle_solar_day                                     25.0 kWh      issue A: 12 panels
+C  cool_drum_day_el                                    6.735 kWh      one drum all day
+C  circle_summer_total                                 23.47 kWh      two drums cooled + the house
+E  circle_battery                                       24.0 kWh      the battery box already on each core, taken as 8 kWh each
+
+== FIRE SPRINKLERS
+L  head_flow                                          49.205 L/min    13 gpm a head, the usual listing for a 16 x 16 ft room
+L  heads_at_once                                         2.0          county standard F-2: design for the two heads furthest from the supply
+L  domestic_add                                       18.925 L/min    F-2: add 5 gpm for the house unless it is shut off
+C  flow_total                                        117.335 L/min    2 x 13 + 5 gpm
+L  duration                                             10.0 min      NFPA 13D: 10 minutes; 7 minutes only for one storey under 2,000 sq ft. The square house is 2,092 sq ft
+C  water_store                                       1173.35 L        flow x 10 minutes
+C  cistern_volume                                    1943.86 L        one cistern: 1.5 m across inside, 1.1 m of water
+C  cistern_cover                                       1.657 -        one cistern alone / the water needed
+L  pressure_at_head                                   48.265 kPa      7 psi at a K 4.9 head for 13 gpm
+C  pressure_need                                     181.636 kPa      head 7 + mains 1 1/4 in + branch, hose and riser 1 in + 3.3 m rise + valves 5 psi
+C  pressure_pump                                     201.818 kPa      F-2: demand may use 90 % of the supply at most
+C  pump_power                                          0.789 kW       flow x pressure / 0.5 efficiency
+E  pump_chosen                                           1.1 kW       one submersible pump in each cistern, each able to feed two heads alone, each on its own wing bus
+C  pump_energy                                         0.183 kWh      ten minutes of one pump
+C  umbilical_travel                                     3.15 m        every rolling room moves exactly one bay
+C  umbilical_chain                                     2.368 m        half the travel + 0.4 m + the bend
+C  hose_exposed_litres                                 1.963 L        water standing in one hose
+U  freeze                                                             the hose and the short riser stand in outside air; the design winter night is -6 C. Listed antifreeze in each room branch, or another answer the Fire Code Official accepts
+U  fire_tank_rule                                                     county fire standard W-1 (water for fire engines where no water company serves) could not be read; neighbouring counties ask about 5,000 gallons for a house this size

@@ -1,0 +1,9 @@
+{
+  "name": "heterarchy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Three desert houses with no main beam and no controller on top.",
+  "scripts": { "test": "node --test" },
+  "license": "SEE LICENSE IN LICENSE"
+}

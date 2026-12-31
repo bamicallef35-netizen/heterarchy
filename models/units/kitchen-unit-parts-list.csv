@@ -1,0 +1,74 @@
+part,material,longest mm,middle mm,shortest mm,drawn volume litres,estimated weight kg,note
+court_kitchen_arm_1_carcass,black_steel,2149,759,560,93.97,88.5,shell drawn 20 mm thick; folded 2 mm steel sheet with stiffeners taken as 12%
+court_kitchen_arm_1_counter_top,concrete_panel,2202,600,40,39.34,94.4,
+court_kitchen_arm_1_draining_rack,timber_dark,420,280,30,1.52,1.1,
+court_kitchen_arm_1_drawer_fronts,navy,1720,700,17,20.58,19.4,fronts drawn solid; folded 1.5 mm sheet taken as 12%
+court_kitchen_arm_1_drawer_pulls,timber_dark,1560,34,24,0.54,0.4,
+court_kitchen_arm_1_holding_down_bolts,bright_steel,1572,419,68,0.03,0.2,
+court_kitchen_arm_1_legs,bright_steel,1650,500,99,1.12,6.1,feet drawn solid; taken as 70%
+court_kitchen_arm_1_mast_post,black_steel,1199,100,100,0.58,4.6,
+court_kitchen_arm_1_sink,bright_steel,600,460,213,7.14,5.0,pan drawn 12 mm thick; 1 mm stainless sheet taken as 9%
+court_kitchen_arm_1_socket_outlet,black_steel,120,120,12,0.17,0.2,box drawn solid; taken as 15%
+court_kitchen_arm_1_socket_outlet_cover,cherry_blossom_grey,106,106,18,0.2,0.2,box drawn solid; taken as 15%
+court_kitchen_arm_1_tank_strap_arm,black_steel,102,40,24,0.1,0.2,arm drawn solid; a 40 x 6 flat taken as 25%
+court_kitchen_arm_1_tank_strap_lug,black_steel,42,40,40,0.07,0.1,lug drawn solid; a 40 x 5 flat taken as 15%
+court_kitchen_arm_1_tap,bright_steel,312,224,24,0.25,1.0,tap drawn solid; taken as 50%
+court_kitchen_arm_1_task_lamp,black_steel,250,40,30,0.3,0.4,housing drawn solid; taken as 15%
+court_kitchen_arm_1_task_lamp_lens,lamp_glow,90,28,6,0.02,0.0,
+court_kitchen_arm_2_carcass,black_steel,2149,759,560,93.97,88.5,shell drawn 20 mm thick; folded 2 mm steel sheet with stiffeners taken as 12%
+court_kitchen_arm_2_counter_top,concrete_panel,2202,600,40,39.34,94.4,
+court_kitchen_arm_2_drawer_fronts,maroon_ebicha,1720,700,17,20.58,19.4,fronts drawn solid; folded 1.5 mm sheet taken as 12%
+court_kitchen_arm_2_drawer_pulls,timber_dark,1560,34,24,0.54,0.4,
+court_kitchen_arm_2_hob_lid,bright_steel,600,460,6,1.65,3.9,lid drawn 6 mm thick; folded 1.5 mm sheet taken as 30%
+court_kitchen_arm_2_holding_down_bolts,bright_steel,1572,419,68,0.03,0.2,
+court_kitchen_arm_2_induction_hob,black_glass_hob,600,460,6,1.52,11.9,
+court_kitchen_arm_2_induction_hob_body,black_steel,540,400,55,11.97,7.5,body drawn solid; taken as 8%
+court_kitchen_arm_2_legs,bright_steel,1650,500,99,1.12,6.1,feet drawn solid; taken as 70%
+court_kitchen_arm_2_mast_post,black_steel,1199,100,100,0.58,4.6,
+court_kitchen_arm_2_pan_rest,black_steel,400,250,12,1.15,3.6,rest drawn solid; a grate taken as 40%
+court_kitchen_arm_2_socket_outlet,black_steel,120,120,12,0.17,0.2,box drawn solid; taken as 15%
+court_kitchen_arm_2_socket_outlet_cover,cherry_blossom_grey,106,106,18,0.2,0.2,box drawn solid; taken as 15%
+court_kitchen_arm_2_tank_strap_arm,black_steel,102,40,24,0.1,0.2,arm drawn solid; a 40 x 6 flat taken as 25%
+court_kitchen_arm_2_tank_strap_lug,black_steel,42,40,40,0.07,0.1,lug drawn solid; a 40 x 5 flat taken as 15%
+court_kitchen_arm_2_task_lamp,black_steel,250,40,30,0.3,0.4,housing drawn solid; taken as 15%
+court_kitchen_arm_2_task_lamp_lens,lamp_glow,90,28,6,0.02,0.0,
+court_kitchen_arm_3_carcass,black_steel,2149,759,560,93.97,88.5,shell drawn 20 mm thick; folded 2 mm steel sheet with stiffeners taken as 12%
+court_kitchen_arm_3_cold_store_vent,bright_steel,480,300,3,0.36,2.9,
+court_kitchen_arm_3_counter_top,concrete_panel,2202,600,40,39.34,94.4,
+court_kitchen_arm_3_cutting_block,timber_dark,600,460,41,11.45,8.0,
+court_kitchen_arm_3_drawer_fronts,tea_brown,1720,700,17,20.58,19.4,fronts drawn solid; folded 1.5 mm sheet taken as 12%
+court_kitchen_arm_3_drawer_pulls,timber_dark,1560,34,24,0.54,0.4,
+court_kitchen_arm_3_holding_down_bolts,bright_steel,1572,419,68,0.03,0.2,
+court_kitchen_arm_3_legs,bright_steel,1650,500,99,1.12,6.1,feet drawn solid; taken as 70%
+court_kitchen_arm_3_mast_post,black_steel,1199,100,100,0.58,4.6,
+court_kitchen_arm_3_scrap_pan,bright_steel,600,460,213,7.16,5.1,pan drawn 12 mm thick; 1 mm stainless sheet taken as 9%
+court_kitchen_arm_3_socket_outlet,black_steel,120,120,12,0.17,0.2,box drawn solid; taken as 15%
+court_kitchen_arm_3_socket_outlet_cover,cherry_blossom_grey,106,106,18,0.2,0.2,box drawn solid; taken as 15%
+court_kitchen_arm_3_tank_strap_arm,black_steel,102,40,24,0.1,0.2,arm drawn solid; a 40 x 6 flat taken as 25%
+court_kitchen_arm_3_tank_strap_lug,black_steel,42,40,40,0.07,0.1,lug drawn solid; a 40 x 5 flat taken as 15%
+court_kitchen_arm_3_task_lamp,black_steel,250,40,30,0.3,0.4,housing drawn solid; taken as 15%
+court_kitchen_arm_3_task_lamp_lens,lamp_glow,90,28,6,0.02,0.0,
+court_kitchen_booms_and_ties,black_steel,3415,2959,643,9.79,23.1,booms drawn solid; tubes 40 x 2 taken as 30%
+court_kitchen_cleanout_plug,bright_steel,56,56,56,0.11,0.0,drawn solid; plastic taken as 5%
+court_kitchen_cold_water_pipe,navy,297,22,22,0.11,0.2,pipe drawn solid; a 22 mm copper pipe taken as 20%
+court_kitchen_condensate_tube,bright_steel,1175,473,363,0.14,0.1,drawn solid as steel; a plastic tube taken as 5%
+court_kitchen_drain_standpipe,black_steel,268,153,115,0.57,0.6,drawn as steel; plastic taken as 13%
+court_kitchen_heat_pump_head,black_steel,540,540,250,55.2,34.7,head drawn solid; a small heat pump taken as 8%
+court_kitchen_hot_water_pipe,maroon_ebicha,297,22,22,0.11,0.2,pipe drawn solid; a 22 mm copper pipe taken as 20%
+court_kitchen_hot_water_tank,navy,1400,540,540,320.12,69.9,tank drawn solid; an insulated steel tank of about 200 litres taken as 70 kg empty
+court_kitchen_island_vent_loop,black_steel,584,158,38,1.19,0.4,drawn solid as steel; a plastic pipe taken as 4%
+court_kitchen_mast,black_steel,750,90,90,0.99,7.8,
+court_kitchen_mast_spider,black_steel,767,664,49,2.64,20.7,
+court_kitchen_power_conduit,tea_brown,297,32,32,0.24,0.2,conduit drawn solid; taken as 12%
+court_kitchen_pull_cord,bright_steel,259,8,8,0.01,0.1,
+court_kitchen_pull_grip,timber_dark,130,32,32,0.1,0.1,
+court_kitchen_relief_pipe,bright_steel,1251,38,33,0.47,0.7,pipe drawn solid; a 22 mm copper pipe taken as 20%
+court_kitchen_sail_1_canvas,canvas_maroon,2728,1871,189,10.41,3.8,"coated cloth, taken as 1.1 kg/m2 of its true area (3.5 m2)"
+court_kitchen_sail_2_canvas,canvas_tea_brown,3150,1777,189,10.41,3.8,"coated cloth, taken as 1.1 kg/m2 of its true area (3.5 m2)"
+court_kitchen_sink_trap,bright_steel,289,80,80,0.62,0.7,trap drawn solid; taken as 15%
+court_kitchen_sink_waste_pipe,black_steel,656,615,257,0.79,0.8,"drawn as steel; a plastic pipe (1,050 kg/m3) taken as 13%"
+court_kitchen_tank_stool,black_steel,635,627,299,2.03,16.0,
+court_kitchen_tank_strap_high,black_steel,553,553,40,0.41,1.1,band drawn 6 mm thick; a 2 mm band taken as 35%
+court_kitchen_tank_strap_low,black_steel,553,553,40,0.41,1.1,band drawn 6 mm thick; a 2 mm band taken as 35%
+court_kitchen_tap_supply_cold,navy,741,682,475,0.37,0.7,pipe drawn solid; a 15 mm copper pipe taken as 25%
+court_kitchen_tap_supply_hot,maroon_ebicha,682,670,281,0.32,0.6,pipe drawn solid; a 15 mm copper pipe taken as 25%
