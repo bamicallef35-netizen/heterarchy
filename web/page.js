@@ -10,6 +10,17 @@ const State = { A: "A, closed", B: "B, breeze", C: "C, supper" };
 /* ---- the 3D stage ---- */
 let stage = null;
 const loading = $("#loading");
+
+// Without WebGL the renders stand in for the model and follow the same levers.
+function pictures() {
+  const file = { circle: "circle-house-state-", "rectangle-triangle": "rectangle-triangle-house-state-", tent: "tent-house-from-above-" };
+  const end = { A: "A-closed", B: "B-breeze", C: "C-supper" };
+  const img = Object.assign(new Image(), { id: "view", alt: "" });
+  $("#view").replaceWith(img);
+  let house = "circle", state = "A";
+  const set = () => { img.src = `renders/houses/${file[house]}${end[state]}.jpg`; img.alt = `The ${house} house, state ${State[state]}`; };
+  return { show: async (h) => { house = h; set(); }, go: (s) => { if (s !== state) { state = s; set(); } }, hold() {} };
+}
 async function choose(which) {
   $$(".pick button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.house === which));
   loading.hidden = false; loading.textContent = "Loading the model";
@@ -17,8 +28,8 @@ async function choose(which) {
     stage ??= (await import("./view.js")).stage($("#view"), { still });
     await stage.show(which); loading.hidden = true;
   } catch (e) {
-    console.error(e);
-    loading.textContent = "The 3D model needs WebGL, which this browser has not got. The renders are below.";
+    console.warn("No WebGL here, so the page shows renders.", e);
+    stage = pictures(); await stage.show(which); loading.hidden = true;
   }
 }
 $$(".pick button").forEach((b) => b.addEventListener("click", () => choose(b.dataset.house)));
